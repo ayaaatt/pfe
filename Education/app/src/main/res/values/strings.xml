@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Education</string>
+
+    <!-- Page d'accueil -->
+    <string name="home_page_title">A découvrir</string>
+    <string name="home_page_last_plan_section">Derniére plantes</string>
+
+    <!-- Page collection -->
+    <string name="collectio_page_title">Ma collection</string>
+
+
+
+</resources>
